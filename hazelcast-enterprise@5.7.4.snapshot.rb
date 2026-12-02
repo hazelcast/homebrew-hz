@@ -2,7 +2,7 @@ class HazelcastEnterpriseAT574Snapshot < Formula
     desc "Hazelcast is a streaming and memory-first application platform for fast, stateful, data-intensive workloads on-premises, at the edge or as a fully managed cloud service."
     homepage "https://github.com/hazelcast/hazelcast-command-line"
     url "https://repository.hazelcast.com/snapshot/com/hazelcast/hazelcast-enterprise-distribution/5.7.4-SNAPSHOT/hazelcast-enterprise-distribution-5.7.4-SNAPSHOT.tar.gz"
-    sha256 "fc0e8208f56dd32e17b9ca1da5193347c23d2305a746ed39561cc1fb145e48ad"
+    sha256 "e0c0877fe8d5c6eb075be13c081fa9563733569a8999a836e13ff1591f0d8797"
     conflicts_with "hazelcast-enterprise@6.0.0.snapshot", because: "you can install only a single hazelcast or hazelcast-enterprise package"
     conflicts_with "hazelcast-enterprise@5.8.0.snapshot", because: "you can install only a single hazelcast or hazelcast-enterprise package"
     conflicts_with "hazelcast-enterprise@5.7.3.snapshot", because: "you can install only a single hazelcast or hazelcast-enterprise package"
