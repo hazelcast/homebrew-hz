@@ -3,7 +3,7 @@ class HazelcastManagementCenterAT5140Snapshot < Formula
     homepage "https://github.com/hazelcast/hazelcast-command-line"
     version "5.14.0-SNAPSHOT"
     url "https://repository.hazelcast.com/download/management-center/hazelcast-management-center-latest-snapshot.tar.gz"
-    sha256 "25dec33d8e8c32a796b334a927d5362169475f836acae7d52a0a446f5e7f7fb3"
+    sha256 "e77e9333679755c6a48d3f550a9553bd37e8b1adfcc28216db3a3b1df24107ac"
     conflicts_with "hazelcast-management-center@6.0.snapshot", because: "you can install only a single hazelcast-management-center package"
     conflicts_with "hazelcast-management-center@6.0.0.snapshot", because: "you can install only a single hazelcast-management-center package"
     conflicts_with "hazelcast-management-center@5.9.1.snapshot", because: "you can install only a single hazelcast-management-center package"
